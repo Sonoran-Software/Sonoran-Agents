@@ -2,7 +2,7 @@
   "mcpServers": {
     "sonoran-docs": {
       "type": "http",
-      "url": "https://docs.sonoransoftware.com/~gitbook/mcp"
+      "url": "https://docs.sonoransoftware.com/mcp"
     },
     "sonoran-actions": {
       "type": "http",

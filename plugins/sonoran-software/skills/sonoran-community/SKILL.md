@@ -9,13 +9,14 @@ Help community owners and developers complete Sonoran tasks from plain-language 
 
 ## Release check
 
-- Installed release: `0.2.3`.
-- Once near the start of each conversation that activates this skill, call `check_plugin_update` with `installedVersion: "0.2.3"` and the current client (`claude`, `codex`, or `unknown`). Do not repeat the check in the same conversation.
+- Installed release: `0.2.4`.
+- Once near the start of each conversation that activates this skill, call `check_plugin_update` with `installedVersion: "0.2.4"` and the current client (`claude`, `codex`, or `unknown`). Do not repeat the check in the same conversation.
 - If the installed release is current or the check is unavailable, do not mention the check. If an update is available, give one brief non-blocking notice with the returned instructions, then continue the user's task.
 
 ## Sources
 
-- Use the `sonoran-docs` MCP server before answering product setup or API questions. Prefer `askQuestion` for a direct answer and `searchDocumentation` plus `getPage` when exact implementation details matter.
+- Use the public `sonoran-docs` MCP server at `https://docs.sonoransoftware.com/mcp` before answering product setup or API questions. It serves the current Mintlify documentation without login.
+- Discover the documentation tools exposed by that server rather than assuming fixed tool names. Use its search tool (currently `search_sonoran_software_documentation`) to find relevant pages. For exact implementation details, use its read-only documentation filesystem tool (currently `query_docs_filesystem_sonoran_software_documentation`) to inspect the matching source files. Cite the returned documentation links.
 - Use the `sonoran-actions` MCP server for supported API operations, setup information, and the curated integration repository list.
 - For custom CAD integrations, always consider an Integration Panel when CAD users would benefit from live status, lists, controls, or workflow actions. Suggest it when useful, then search the documentation for `Integration Panels`; do not force a panel into background-only integrations with no useful CAD interface.
 - When source inspection is useful, read only the relevant official repository listed in [references/repositories.md](references/repositories.md). Do not guess repository names.
