@@ -56,7 +56,11 @@ codex plugin add sonoran-software@sonoran-software
 
 Restart Codex or ChatGPT and begin a new conversation after updating.
 
-### Latest release: 0.2.4
+### Latest release: 0.2.5
+
+- Remove the optional `$schema` field from the Claude plugin manifest to prevent a warning during marketplace sync.
+
+### 0.2.4
 
 - Connect documentation tools to the new public Mintlify MCP at `https://docs.sonoransoftware.com/mcp`.
 - Discover the current documentation search and read-only source tools instead of relying on GitBook tool names.

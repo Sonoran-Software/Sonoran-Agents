@@ -9,8 +9,8 @@ Help community owners and developers complete Sonoran tasks from plain-language 
 
 ## Release check
 
-- Installed release: `0.2.4`.
-- Once near the start of each conversation that activates this skill, call `check_plugin_update` with `installedVersion: "0.2.4"` and the current client (`claude`, `codex`, or `unknown`). Do not repeat the check in the same conversation.
+- Installed release: `0.2.5`.
+- Once near the start of each conversation that activates this skill, call `check_plugin_update` with `installedVersion: "0.2.5"` and the current client (`claude`, `codex`, or `unknown`). Do not repeat the check in the same conversation.
 - If the installed release is current or the check is unavailable, do not mention the check. If an update is available, give one brief non-blocking notice with the returned instructions, then continue the user's task.
 
 ## Sources
