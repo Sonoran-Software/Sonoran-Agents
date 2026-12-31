@@ -1,8 +1,8 @@
 {
   "name": "sonoran-software",
   "displayName": "Sonoran Software",
-  "version": "0.2.5",
-  "description": "Install, configure, and build with Sonoran CAD, CMS, Radio, and official game integrations.",
+  "version": "0.3.0",
+  "description": "Manage Sonoran CMS and CAD with your Sonoran account, install game resources and build integrations.",
   "author": {
     "name": "Sonoran Software Systems",
     "url": "https://sonoransoftware.com"

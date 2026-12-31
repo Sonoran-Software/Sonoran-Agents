@@ -2,7 +2,7 @@
 
 Official plugins and agent workflows for Sonoran CAD, CMS, Radio, and supported game integrations.
 
-The repository keeps two distinct products: `sonoran-software` for developers building integrations and `sonoran-customer` for customers administering communities through their Sonoran account.
+The `sonoran-software` plugin combines development tools with signed-in CMS and CAD administration. The smaller `sonoran-customer` plugin focuses on CAD.
 
 ## Claude Cowork
 
@@ -56,7 +56,13 @@ codex plugin add sonoran-software@sonoran-software
 
 Restart Codex or ChatGPT and begin a new conversation after updating.
 
-### Latest release: 0.2.5
+### Latest release 0.3.0
+
+- Connect Sonoran CMS or CAD from Claude and Codex through Sonoran Accounts.
+- The first login requests the selected product's read and write permissions together. Reconnect older limited grants to approve the additional scopes. If your previous registration only supports listing communities, add a new connection for that product.
+- Use the built-in community servers for supported admin tasks. The developer tool `get_community_connector` returns setup details for either product.
+
+### 0.2.5
 
 - Remove the optional `$schema` field from the Claude plugin manifest to prevent a warning during marketplace sync.
 
@@ -73,11 +79,11 @@ Restart Codex or ChatGPT and begin a new conversation after updating.
 - Build custom integrations for Sonoran products.
 - Preview and create supported Sonoran CAD API actions with confirmation safeguards.
 
-It connects to the Sonoran documentation and developer-action MCPs. API credentials are requested only when a tool requires them and must never be committed to source control.
+It includes the public documentation and developer MCPs, plus separate [CMS](https://sonoransoftware.com/mcp/customer/cms) and [CAD](https://sonoransoftware.com/mcp/customer) connectors. Sign in through your host when you need community access. Admin tasks use your existing permissions. API credentials are requested only when a tool requires them and must never be committed to source control.
 
 ## Customer plugin
 
-The separate customer plugin signs users in with their Sonoran account. Its first release provides read-only discovery of the CAD communities they can access. Administrative tools will require live product permissions and explicit confirmation.
+The separate customer plugin connects to CAD through Sonoran Accounts. It retains its own configuration and approval requirements.
 
 ## Availability
 

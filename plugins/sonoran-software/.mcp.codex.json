@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "sonoran-docs": {
+      "type": "http",
+      "url": "https://docs.sonoransoftware.com/mcp"
+    },
+    "sonoran-actions": {
+      "type": "http",
+      "url": "https://sonoransoftware.com/mcp"
+    },
+    "sonoran-cms": {
+      "type": "http",
+      "url": "https://sonoransoftware.com/mcp/customer/cms",
+      "scopes": [
+        "cms.communities.read",
+        "cms.read",
+        "cms.write",
+        "cms.admin",
+        "offline_access"
+      ]
+    },
+    "sonoran-cad": {
+      "type": "http",
+      "url": "https://sonoransoftware.com/mcp/customer",
+      "scopes": [
+        "cad.communities.read",
+        "cad.admin.read",
+        "cad.admin.write",
+        "offline_access"
+      ]
+    }
+  }
+}

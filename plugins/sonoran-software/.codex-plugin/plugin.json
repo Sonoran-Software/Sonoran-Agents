@@ -1,7 +1,7 @@
 {
   "name": "sonoran-software",
-  "version": "0.2.5",
-  "description": "Install, configure, and build with Sonoran CAD, CMS, Radio, and official game integrations.",
+  "version": "0.3.0",
+  "description": "Manage Sonoran CMS and CAD with your Sonoran account, install game resources and build integrations.",
   "author": {
     "name": "Sonoran Software Systems",
     "url": "https://sonoransoftware.com"
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Sonoran Software",
     "shortDescription": "Set up and customize your Sonoran community.",
-    "longDescription": "Use plain language to install official resources, configure Sonoran products, search current documentation, and build custom game integrations.",
+    "longDescription": "Manage CMS websites, members and CAD settings with Sonoran Accounts. Install official resources, search documentation and build game integrations.",
     "developerName": "Sonoran Software Systems",
     "category": "Developer Tools",
     "capabilities": [
@@ -43,5 +43,5 @@
     "composerIcon": "./assets/sonoran-software-icon.png",
     "logo": "./assets/sonoran-software-icon.png"
   },
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.codex.json"
 }

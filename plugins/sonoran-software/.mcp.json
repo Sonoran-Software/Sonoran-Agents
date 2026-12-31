@@ -7,6 +7,20 @@
     "sonoran-actions": {
       "type": "http",
       "url": "https://sonoransoftware.com/mcp"
+    },
+    "sonoran-cms": {
+      "type": "http",
+      "url": "https://sonoransoftware.com/mcp/customer/cms",
+      "oauth": {
+        "scopes": "cms.communities.read cms.read cms.write cms.admin offline_access"
+      }
+    },
+    "sonoran-cad": {
+      "type": "http",
+      "url": "https://sonoransoftware.com/mcp/customer",
+      "oauth": {
+        "scopes": "cad.communities.read cad.admin.read cad.admin.write offline_access"
+      }
     }
   }
 }
